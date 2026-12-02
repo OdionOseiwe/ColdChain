@@ -1,0 +1,21 @@
+{
+  "name": "coldchain-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AI-powered cold-chain monitoring with Reactive Network cross-chain response",
+  "workspaces": ["apps/backend", "apps/frontend", "scripts"],
+  "scripts": {
+    "abis": "node scripts/export-abis.mjs",
+    "build:contracts": "cd contracts && forge build",
+    "test:contracts": "cd contracts && forge test",
+    "test:ai": "cd services/ai-engine && .venv/bin/python -m pytest -q",
+    "test:backend": "npm -w apps/backend run test",
+    "test:frontend": "npm -w apps/frontend run test",
+    "test": "npm run test:contracts && npm run test:ai && npm run test:backend && npm run test:frontend",
+    "dev:ai": "cd services/ai-engine && .venv/bin/uvicorn app.main:app --port 8001 --reload",
+    "dev:backend": "npm -w apps/backend run dev",
+    "dev:frontend": "npm -w apps/frontend run dev",
+    "demo": "npm -w scripts run demo"
+  },
+  "engines": { "node": ">=20" }
+}

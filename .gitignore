@@ -1,0 +1,21 @@
+# dependencies / builds
+node_modules/
+dist/
+*.tsbuildinfo
+.venv/
+__pycache__/
+.pytest_cache/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# secrets — never commit
+.env
+.env.*
+!.env.example
+
+# local-only artefacts (testnet deployment records ARE committed as evidence)
+deployments/local.json
+deployments/demo-run-*.json
+*.log
+.DS_Store

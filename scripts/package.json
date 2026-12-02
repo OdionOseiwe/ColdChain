@@ -1,0 +1,19 @@
+{
+  "name": "@coldchain/scripts",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx --env-file-if-exists=../.env demo.ts",
+    "deploy:origin": "tsx --env-file-if-exists=../.env deploy-origin.ts",
+    "deploy:destination": "tsx --env-file-if-exists=../.env deploy-destination.ts"
+  },
+  "dependencies": {
+    "viem": "^2.58.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
